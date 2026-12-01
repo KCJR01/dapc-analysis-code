@@ -8,4 +8,4 @@ Included scripts:
 3. mem-prediction: Runs mixed effect models through Mixed effects models, and generates prediction values from results for plotting
    
 Dat files from popcluster are run in the following order: 
-[Popcluster_output.dat] -> individual-loci-sampling -> [sampled_pop.raw] -> dapc-accuracy-stats -> [simuation_accuracy_info.csv] -> mem-prediction -> results
+[Popcluster_output.dat] -> individual-loci-sampling.py -> [sampled_pop.raw] -> dapc-accuracy-stats.R -> [simuation_accuracy_info.csv] -> mem-prediction.R -> results
